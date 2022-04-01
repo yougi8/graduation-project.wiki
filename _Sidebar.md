@@ -1,2 +1,2 @@
-1. pose detection
-2. introduction
+1. [home](https://github.com/yougi8/graduation-project/wiki)
+2. [introduction](https://github.com/yougi8/graduation-project/wiki/introduction)
