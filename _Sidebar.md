@@ -4,18 +4,24 @@
 2. [introduction](https://github.com/yougi8/graduation-project/wiki/introduction)
 3. system Architecture
 4. marketing
-
 # Guide & API
+### server 
+1. getting starting
+2. API
+> * A
+> * B
 
-## server 
-> firebase
+
+### tts
+
+### pose detection
+1. getting starting
+2. API
+> * ML5
+> * P5
 
 
-## tts
-
-## pose detection
-
-## chatbot
+### chatbot
 
 # Appendix
 
