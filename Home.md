@@ -1,12 +1,12 @@
 # Yoga Pose estimation
 ***
 
-## Graduation Project
+## Presentation Video
 
 ***
 
 
- ## abstract 
+ ## Overview
 
 ***
 
