@@ -2,7 +2,7 @@
 
 1. [home](https://github.com/yougi8/graduation-project/wiki)
 2. [introduction](https://github.com/yougi8/graduation-project/wiki/introduction)
-3. [system Architecture](https://github.com/yougi8/graduation-project/wiki/system-architecture)
+3. [System Architecture](https://github.com/yougi8/graduation-project/wiki/system-architecture)
 4. marketing
 # Guide & API
 ### server 
