@@ -1,4 +1,4 @@
-## Marketing
+
 ![marketing_1](https://github.com/yougi8/graduation-project/blob/main/images/marketing_1.png)
 ![marketing_2](https://github.com/yougi8/graduation-project/blob/main/images/marketing_2.png)
 ![marketing_3](https://github.com/yougi8/graduation-project/blob/main/images/marketing_3.png)
