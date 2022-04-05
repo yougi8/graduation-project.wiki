@@ -1,9 +1,9 @@
 # yoga pose
 
-1. [home](https://github.com/yougi8/graduation-project/wiki)
-2. [introduction](https://github.com/yougi8/graduation-project/wiki/introduction)
-3. [System Architecture](https://github.com/yougi8/graduation-project/wiki/system-architecture)
-4. marketing
+1. [**home**](https://github.com/yougi8/graduation-project/wiki)
+2. [**introduction**](https://github.com/yougi8/graduation-project/wiki/introduction)
+3. [**System Architecture**](https://github.com/yougi8/graduation-project/wiki/system-architecture)
+4. [**marketing**](https://github.com/yougi8/graduation-project/wiki/marketing)
 # Guide & API
 ### server 
 1. getting starting
