@@ -18,7 +18,7 @@
 1. [getting starting](https://github.com/yougi8/graduation-project/wiki/pose-detection-stating-guide)
 2. API
 > * [ML5](https://github.com/yougi8/graduation-project/wiki/ML5)
-> * P5
+> * [p5](https://github.com/yougi8/graduation-project/wiki/P5)
 
 
 ### chatbot
