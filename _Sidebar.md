@@ -6,7 +6,7 @@
 4. [**marketing**](https://github.com/yougi8/graduation-project/wiki/marketing)
 # Guide & API
 ### server 
-1. getting starting
+1. getting starting 
 2. API
 > * A
 > * B
@@ -15,7 +15,7 @@
 ### tts
 
 ### pose detection
-1. getting starting
+1. [getting starting](https://github.com/yougi8/graduation-project/wiki/pose-detection-stating-guide)
 2. API
 > * ML5
 > * P5
