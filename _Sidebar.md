@@ -8,7 +8,7 @@
 ### server 
 1. getting starting 
 2. API
-> * A
+> * [Firebase](https://github.com/yougi8/graduation-project/wiki/firebase)
 > * B
 
 
