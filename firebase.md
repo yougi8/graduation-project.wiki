@@ -18,4 +18,6 @@ Typical Firebase features include authentication, database, storage, remote conf
 ### Step 1. Add new project in [Console](https://console.firebase.google.com)
 ![firebase_new](https://user-images.githubusercontent.com/51251702/167331409-4a7c7978-55e4-41df-aba5-74547a68f972.JPG)
 
-### Step 2.
+### Step 2. Register Web project
+![register](https://user-images.githubusercontent.com/51251702/167331988-40a5f7b4-67f5-43ed-ae9f-442e613c4b3a.JPG)
+> 1. Click `</>` icon
