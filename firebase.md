@@ -14,3 +14,5 @@ Typical Firebase features include authentication, database, storage, remote conf
 * What users who use Firebase a lot are saying is that the server is often slow to respond.
 * Firebase's databases, FireStore (new version database) and RealTimeDatabase (old version database), both have very poor queries.  
 
+# Add firebased to Web project  
+Step 1. Add new project in [Console](https://console.firebase.google.com/u/0/?hl=ko)
