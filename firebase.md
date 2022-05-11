@@ -50,6 +50,11 @@ const firebaseConfig = {
 // Initialize Firebase
 const app = initializeApp(firebaseConfig);
 const analytics = getAnalytics(app);
-```
+```   
+
+
+# Management user info   
+![login](https://user-images.githubusercontent.com/51251702/167861018-f33efbaa-5f67-43c8-a5c1-0c9287731e4e.JPG)   
+
 
 
