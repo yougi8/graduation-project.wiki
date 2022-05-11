@@ -37,14 +37,14 @@ import { getAnalytics } from "firebase/analytics";
 // Your web app's Firebase configuration
 // For Firebase JS SDK v7.20.0 and later, measurementId is optional
 const firebaseConfig = {
-  apiKey: "AIzaSyAuiTI0MsCaevS19TFcd657h0d5jFqNDe4",
-  authDomain: "yoga-23bfb.firebaseapp.com",
-  databaseURL: "https://yoga-23bfb-default-rtdb.firebaseio.com",
-  projectId: "yoga-23bfb",
-  storageBucket: "yoga-23bfb.appspot.com",
-  messagingSenderId: "291718372049",
-  appId: "1:291718372049:web:c6fcfe7dd4c96b188783f0",
-  measurementId: "G-GGDXCYMJSH"
+  apiKey: "**yourcode**",
+  authDomain: "**yourcode**",
+  databaseURL: "**yourcode**",
+  projectId: "**yourcode**",
+  storageBucket: "**yourcode**",
+  messagingSenderId: "**yourcode**",
+  appId: "**yourcode**",
+  measurementId: "**yourcode**"
 };
 
 // Initialize Firebase
