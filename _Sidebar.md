@@ -9,7 +9,7 @@
 1. getting starting 
 2. API
 > * [Firebase](https://github.com/yougi8/graduation-project/wiki/firebase)
-> * B
+> * [Fullcalendar](https://github.com/yougi8/graduation-project/wiki/fullcalendar)
 
 
 ### tts
