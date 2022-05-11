@@ -57,11 +57,11 @@ const analytics = getAnalytics(app);
 ![login](https://user-images.githubusercontent.com/51251702/167861018-f33efbaa-5f67-43c8-a5c1-0c9287731e4e.JPG)   
 ### Firbase provide email-login function.   
 
-    -> Using **Jquery**, we store the **email**, **password**, and **nickname **values ​​entered    
-       by the user and check whether there are **duplicate** emails      
+    -> Using Jquery, we store the email, password, and nickname values ​​entered    
+       by the user and check whether there are duplicate emails      
        through the firebase email authentication module.    
-    -> After that, if it is possible to join, the **logUser()** function saves    
-       the user's information in the **Realtime database** of Firebase separately.    
+    -> After that, if it is possible to join, the logUser() function saves    
+       the user's information in the Realtime database of Firebase separately.    
 
 
 
