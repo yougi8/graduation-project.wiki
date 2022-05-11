@@ -1,18 +1,18 @@
-# yoga pose
+# Yoga pose
 
 1. [**Home**](https://github.com/yougi8/graduation-project/wiki)
 2. [**Untroduction**](https://github.com/yougi8/graduation-project/wiki/introduction)
 3. [**System Architecture**](https://github.com/yougi8/graduation-project/wiki/system-architecture)
 4. [**Marketing**](https://github.com/yougi8/graduation-project/wiki/marketing)
 # Guide & API
-### server 
+### Server 
 1. Getting Starting 
 2. API
 > * [Firebase](https://github.com/yougi8/graduation-project/wiki/firebase)
 > * [Fullcalendar](https://github.com/yougi8/graduation-project/wiki/fullcalendar)
 
 
-### tts
+### TTS
 
 ### pose detection
 1. [Getting Starting](https://github.com/yougi8/graduation-project/wiki/pose-detection-stating-guide)
