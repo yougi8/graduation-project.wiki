@@ -19,10 +19,37 @@ Typical Firebase features include authentication, database, storage, remote conf
 ![firebase_new](https://user-images.githubusercontent.com/51251702/167331409-4a7c7978-55e4-41df-aba5-74547a68f972.JPG)
 
 ### Step 2. Register Web project
->  1. Click `</>` icon  
+**>  1. Click `</>` icon  **
 ![register](https://user-images.githubusercontent.com/51251702/167331988-40a5f7b4-67f5-43ed-ae9f-442e613c4b3a.JPG)  
   
 
-> 2. Set `web name` and click `앱 등록`  
-![webname](https://user-images.githubusercontent.com/51251702/167845373-05896390-cbd9-45fa-a527-022748521702.JPG)
+**> 2. Set `web name` and click `앱 등록`**  
+![webname](https://user-images.githubusercontent.com/51251702/167845373-05896390-cbd9-45fa-a527-022748521702.JPG)  
+
+### Step 3. write code at front-end (SDK)   
+```
+// Import the functions you need from the SDKs you need
+import { initializeApp } from "firebase/app";
+import { getAnalytics } from "firebase/analytics";
+// TODO: Add SDKs for Firebase products that you want to use
+// https://firebase.google.com/docs/web/setup#available-libraries
+
+// Your web app's Firebase configuration
+// For Firebase JS SDK v7.20.0 and later, measurementId is optional
+const firebaseConfig = {
+  apiKey: "AIzaSyAuiTI0MsCaevS19TFcd657h0d5jFqNDe4",
+  authDomain: "yoga-23bfb.firebaseapp.com",
+  databaseURL: "https://yoga-23bfb-default-rtdb.firebaseio.com",
+  projectId: "yoga-23bfb",
+  storageBucket: "yoga-23bfb.appspot.com",
+  messagingSenderId: "291718372049",
+  appId: "1:291718372049:web:c6fcfe7dd4c96b188783f0",
+  measurementId: "G-GGDXCYMJSH"
+};
+
+// Initialize Firebase
+const app = initializeApp(firebaseConfig);
+const analytics = getAnalytics(app);
+```
+
 
