@@ -14,7 +14,7 @@
 
 ### TTS
 
-### pose detection
+### Pose detection
 1. [Getting Starting](https://github.com/yougi8/graduation-project/wiki/pose-detection-stating-guide)
 2. API
 > * [ML5](https://github.com/yougi8/graduation-project/wiki/ML5)
