@@ -19,7 +19,7 @@ Typical Firebase features include authentication, database, storage, remote conf
 ![firebase_new](https://user-images.githubusercontent.com/51251702/167331409-4a7c7978-55e4-41df-aba5-74547a68f972.JPG)
 
 ### Step 2. Register Web project
-**>  1. Click `</>` icon  **   
+**>  1. Click `</>` icon**   
 ![register](https://user-images.githubusercontent.com/51251702/167331988-40a5f7b4-67f5-43ed-ae9f-442e613c4b3a.JPG)  
   
 
