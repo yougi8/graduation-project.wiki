@@ -6,7 +6,7 @@
 4. [**Marketing**](https://github.com/yougi8/graduation-project/wiki/marketing)
 # Guide & API
 ### Server 
-1. ![Getting Starting](https://github.com/yougi8/graduation-project/wiki/introduction#process) 
+1. [Getting Starting](https://github.com/yougi8/graduation-project/wiki/introduction#process) 
 2. API
 > * [Firebase](https://github.com/yougi8/graduation-project/wiki/firebase)
 > * [Fullcalendar](https://github.com/yougi8/graduation-project/wiki/fullcalendar)
