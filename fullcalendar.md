@@ -52,7 +52,8 @@ link : https://fullcalendar.io/docs/initialize-globals
 ```   
 
 
-
+# Record exercise   
+![diary](https://user-images.githubusercontent.com/51251702/168008119-a48be296-debf-4fa5-94a8-92efebc2aa64.JPG)   
 
 
 
