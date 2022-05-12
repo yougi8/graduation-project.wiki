@@ -8,5 +8,19 @@ Fullcalendar is an open source library based on JavaScript, so that you can easi
 * **Paid license(Fullcalendar Schedular)** - resource name &event management schedular   
 
 # Set library   
-**3 Methods**   : `npn install / package download / CDN`   
-1. 
+**3 Methods**   : `npm install / package download / CDN`   
+
+> npm install   
+
+```    
+npm install fullcalendar   
+```   
+
+> package download   
+link : https://fullcalendar.io/docs/initialize-globals  
+
+> CDN   
+link : https://fullcalendar.io/docs/initialize-globals   
+
+
+
