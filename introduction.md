@@ -28,7 +28,9 @@
 ## Problem statement
 
 1. At first, we tried to tell the wrong part of the posture by voice, but when there were many wrong parts, it was not delivered, so the voice came out only when the motion was successful.
+
 2. Teachable is not compatible with JavaScript. It was judged that it was difficult to use because the accuracy of each posture was low. Therefore, a pose net compatible with js was used.
+
 3. We tried to use a thermal imaging camera, but we couldn't because we couldn't get the temperature information right away through the camera.
 
 ## Technology
