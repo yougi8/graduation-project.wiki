@@ -31,7 +31,7 @@ kaggle : https://www.kaggle.com/
  
 ![크기변환 동영상 저장](https://user-images.githubusercontent.com/75898031/163508904-00dd9b6b-6f09-4e29-a183-d2a44da8ff6b.png)
 
-> 해당 형식으로 스켈레론 저장  
+> Save skeleton in that format
 ![크기변환 크기변환 js 저장](https://user-images.githubusercontent.com/75898031/163510290-bc9b76ac-a534-4fe9-a54e-f76bb074e052.png)
 
 
