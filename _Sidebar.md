@@ -4,7 +4,7 @@
 2. [**Introduction**](https://github.com/yougi8/graduation-project/wiki/introduction)
 3. [**System Architecture**](https://github.com/yougi8/graduation-project/wiki/system-architecture)
 4. [**Marketing**](https://github.com/yougi8/graduation-project/wiki/marketing)   
-5. [**Presentation**]()  
+5. [**Presentation**](https://github.com/yougi8/graduation-project/wiki/presentation)  
 # Guide & API
 ### Server 
 1. [Getting Starting](https://github.com/yougi8/graduation-project/wiki/introduction#process) 
