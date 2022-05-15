@@ -14,6 +14,8 @@
 
 
 ### TTS
+1. API
+> * [Web Speech API](https://github.com/yougi8/graduation-project/wiki/TTS-API)
 
 ### Pose detection
 1. [Getting Starting](https://github.com/yougi8/graduation-project/wiki/pose-detection-stating-guide)
