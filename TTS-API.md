@@ -13,3 +13,29 @@ We used SpeechSynthesis Interface. See below for a list of compatible browsers.
 It is supported by most web browsers in use.
 ![](https://github.com/yougi8/graduation-project/blob/main/images/Speech_syntehsis_API2.jpg)
 
+```
+var msg = new SpeechSynthesisUtterance(); // load TTS
+var voices = window.speechSynthesis.getVoices(); // load voices   
+
+...
+
+function speech(txt){
+	if(!window.speechSynthesis){
+		alert("browser does not support TTS.");
+		return;
+	}
+	
+	var lang = 'ko-KR';
+	window.speechSynthesis.cancel();
+	
+	msg.voice = voices[3];
+	msg.volume = 1;
+	msg.rate = 1;
+	msg.pitch = 2;
+	msg.lang = lang;
+	msg.text = txt
+
+	window.speechSynthesis.speak(msg);
+}
+```
+Used to call the speech("msg") function where speech synthesis is required.
