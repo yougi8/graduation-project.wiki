@@ -38,4 +38,4 @@ function speech(txt){
 	window.speechSynthesis.speak(msg);
 }
 ```
-Used to call the speech("msg") function where speech synthesis is required.
+This feature provides feedback on the user's posture, even if the user can not see the screen.
