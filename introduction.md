@@ -41,6 +41,7 @@
   - MobileNet is implemented for real-time pose estimation in a mobile environment. This detects the shape, skeleton information, and posture of a person in a video webcam.
   - Find the keypoint for 17 joints in Posenet. use coordinates to determine the posture
 - Reduce loss by training data collected through the Kaggle yoga pose dataset.
+
 - Pose Detection
   - First, detect people.
     We made detection when the detection rate of the nose and ankle exceeded 50%.
