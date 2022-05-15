@@ -1,5 +1,5 @@
 # Web Speech API
-Web Speech API supports speech recognition and speech synthesis through JavaScript for web developers. 
+[Web Speech API](https://wicg.github.io/speech-api/) supports speech recognition and speech synthesis through JavaScript for web developers. 
 Developers can either receive user voice as input or use text-to-speech as output.
 This is not a W3C standard, so it can be used only if the browser supports it.      
 Web Speech API provides two interfaces below.
@@ -28,14 +28,14 @@ function speech(txt){
 	var lang = 'ko-KR';
 	window.speechSynthesis.cancel();
 	
-	msg.voice = voices[3];
-	msg.volume = 1;
-	msg.rate = 1;
-	msg.pitch = 2;
+	msg.voice = voices["Optional"];
+	msg.volume = "0 to 1";
+	msg.rate = "0.1 to 10";
+	msg.pitch = "0 to 2";
 	msg.lang = lang;
 	msg.text = txt
 
 	window.speechSynthesis.speak(msg);
 }
 ```
-This feature provides feedback on the user's posture, even if the user can not see the screen.
+It works by calling the function defined above, passing the message you want to synthesize to the parameter.
