@@ -11,7 +11,7 @@
 * [Process](https://github.com/yougi8/graduation-project/wiki/System-Architecture)
 ### Marketing
 * [Market Trend](https://github.com/yougi8/graduation-project/wiki/marketing)
-* [3C](https://github.com/yougi8/graduation-project/wiki#3c---customer--company-competitor)
+* [3C](https://github.com/yougi8/graduation-project/wiki/marketing#3c---customer--company--competitor)
 * [STP](https://github.com/yougi8/graduation-project/wiki/marketing#stp---segmentation--targeting--positioning)   
 ### [Presentation](https://github.com/yougi8/graduation-project/wiki/presentation)  
 # Guide & API
