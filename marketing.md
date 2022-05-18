@@ -1,10 +1,11 @@
-# Market Trend
+## Market Trend
 ![marketing_1](https://github.com/yougi8/graduation-project/blob/main/images/marketing_1.png)
 
 ***
 
 ![marketing_2](https://github.com/yougi8/graduation-project/blob/main/images/marketing_2.png)
 ***
+## 3C - Customer / Company / 
 ![marketing_3](https://github.com/yougi8/graduation-project/blob/main/images/marketing_3.png)
 ***
 ![marketing_4](https://github.com/yougi8/graduation-project/blob/main/images/marketing_4.png)
