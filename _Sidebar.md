@@ -14,7 +14,7 @@
 * [3C](https://github.com/yougi8/graduation-project/wiki/marketing#3c---customer--company--competitor)
 * [STP](https://github.com/yougi8/graduation-project/wiki/marketing#stp---segmentation--targeting--positioning)   
 ### Presentation
-* [Presentation](https://github.com/yougi8/graduation-project/wiki/presentation)  
+* [Presentation Video](https://github.com/yougi8/graduation-project/wiki/presentation)  
 
 
 # Guide & API
