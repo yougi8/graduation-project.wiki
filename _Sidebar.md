@@ -2,7 +2,7 @@
 
 ### [Home](https://github.com/yougi8/graduation-project/wiki)
 ### [Introduction](https://github.com/yougi8/graduation-project/wiki/introduction)
-### [System Architecture](https://github.com/yougi8/graduation-project/wiki/system-architecture)   
+### System Architecture
 * [Brief Description](https://github.com/yougi8/graduation-project/wiki/introduction#brief-description)
 * [Motivation](https://github.com/yougi8/graduation-project/wiki/introduction#motivation)
 * [Process](https://github.com/yougi8/graduation-project/wiki/introduction#process)
