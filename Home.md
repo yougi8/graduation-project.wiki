@@ -66,3 +66,9 @@
   - And compared to the angle of the user and the angle of the trainer,
     If there is a difference of more than 30 degrees, show the angle correction comment.
   - In the case of keypoints that differ by more than 30 degrees, we put them in the mistake array and marked them with red lines to help users correct the wrong posture, allowing users to intuitively know which angle is wrong.
+
+- Chatbot
+  - Produced using Google's dialog flow.
+  - Register the user's expected questions and set the answer accordingly.
+  - This will guide you on how to use our program and what you have asked.
+  
