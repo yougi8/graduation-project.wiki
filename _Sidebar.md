@@ -7,7 +7,9 @@
 * [Process](https://github.com/yougi8/graduation-project/wiki/introduction#process)
 * [Problem Statement](https://github.com/yougi8/graduation-project/wiki/introduction#problem-statement)
 * [Technology](https://github.com/yougi8/graduation-project/wiki/introduction#technology)
-### [System Architecture](https://github.com/yougi8/graduation-project/wiki/System-Architecture)
+### System Architecture
+* [Pose](https://github.com/yougi8/graduation-project/wiki/System-Architecture)
+* [UML](https://github.com/yougi8/graduation-project/wiki/System-Architecture#uml)
 ### [Marketing](https://github.com/yougi8/graduation-project/wiki/marketing)   
 ### [Presentation](https://github.com/yougi8/graduation-project/wiki/presentation)  
 # Guide & API
