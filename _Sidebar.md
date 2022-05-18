@@ -1,6 +1,7 @@
 # Yoga pose
 
-### [Home](https://github.com/yougi8/graduation-project/wiki)
+### Home
+* [Overview](https://github.com/yougi8/graduation-project/wiki)
 ### Introduction
 * [Brief Description](https://github.com/yougi8/graduation-project/wiki/introduction)
 * [Motivation](https://github.com/yougi8/graduation-project/wiki/introduction#motivation)
