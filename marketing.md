@@ -5,13 +5,14 @@
 
 ![marketing_2](https://github.com/yougi8/graduation-project/blob/main/images/marketing_2.png)
 ***
-## 3C - Customer / Company / 
+## 3C - Customer / Company / Competitor
 ![marketing_3](https://github.com/yougi8/graduation-project/blob/main/images/marketing_3.png)
 ***
 ![marketing_4](https://github.com/yougi8/graduation-project/blob/main/images/marketing_4.png)
 ***
 ![marketing_5](https://github.com/yougi8/graduation-project/blob/main/images/marketing_5.png)
 ***
+## STP - Segmentation / T
 ![marketing_6](https://github.com/yougi8/graduation-project/blob/main/images/marketing_6.png)
 ***
 ![marketing_7](https://github.com/yougi8/graduation-project/blob/main/images/marketing_7.png)
