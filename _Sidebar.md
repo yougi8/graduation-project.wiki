@@ -1,13 +1,13 @@
 # Yoga pose
 
 ### [Home](https://github.com/yougi8/graduation-project/wiki)
-### [Introduction](https://github.com/yougi8/graduation-project/wiki/introduction)
-### System Architecture
+### Introduction
 * [Brief Description](https://github.com/yougi8/graduation-project/wiki/introduction)
 * [Motivation](https://github.com/yougi8/graduation-project/wiki/introduction#motivation)
 * [Process](https://github.com/yougi8/graduation-project/wiki/introduction#process)
 * [Problem Statement](https://github.com/yougi8/graduation-project/wiki/introduction#problem-statement)
 * [Technology](https://github.com/yougi8/graduation-project/wiki/introduction#technology)
+### System Architecture(https://github.com/yougi8/graduation-project/wiki/System-Architecture)
 ### [Marketing](https://github.com/yougi8/graduation-project/wiki/marketing)   
 ### [Presentation](https://github.com/yougi8/graduation-project/wiki/presentation)  
 # Guide & API
