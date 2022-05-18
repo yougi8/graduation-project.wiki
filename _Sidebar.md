@@ -26,6 +26,8 @@
 
 ### Chatbot
 1. [Getting Starting](https://github.com/yougi8/graduation-project/wiki/chatbot-start)  
+2. API
+> * [DialogFlow](https://github.com/yougi8/graduation-project/wiki/chatbot)
  
 
 
