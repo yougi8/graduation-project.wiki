@@ -22,12 +22,10 @@ Dialogflow can analyze different types of input provided by customers, including
 > `` Response ``
 ![custom_response](https://user-images.githubusercontent.com/51251702/169201307-14271a3e-788e-4bf4-af47-adf2a92eb46a.JPG)
 
-## Quickstart
+## Demo
 
 ![image](https://user-images.githubusercontent.com/83686952/168990114-e5d28d7a-fd0c-4e7d-852b-b3a46a635d5e.png)
 
 ![image](https://user-images.githubusercontent.com/83686952/168990171-537f5918-5e9a-4063-b278-79516333050a.png)
 
 ![image](https://user-images.githubusercontent.com/83686952/168990199-60624a46-a562-4543-a47c-613effec57d9.png)
-
-![image](https://user-images.githubusercontent.com/83686952/168990215-d62d2639-34cb-4ac8-afe6-7cadfb79a1f2.png)
