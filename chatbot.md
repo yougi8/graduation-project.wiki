@@ -5,6 +5,9 @@ Dialogflow is a natural language understanding platform that allows you to easil
 
 Dialogflow can analyze different types of input provided by customers, including text or audio input (such as phone or voice recording). There are also two ways to respond to customers: text or synthetic voice.
 
+## Requirement  
+1. ``Create new agent`` and ``set agent name``
+
 ## Quickstart
 
 ![image](https://user-images.githubusercontent.com/83686952/168990114-e5d28d7a-fd0c-4e7d-852b-b3a46a635d5e.png)
