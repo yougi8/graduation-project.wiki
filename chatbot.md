@@ -7,12 +7,20 @@ Dialogflow can analyze different types of input provided by customers, including
 
 ## Requirement  
 ### 1. `` Create new agent `` and `` set agent name ``  
-### 2. set `` Default Welcome intent `` and `` Response ``
-> `` Default Welcome Intent ``
+### 2. Set `` Default Welcome Intent `` and `` Response ``
+> `` Training Phrases ``
 ![default](https://user-images.githubusercontent.com/51251702/169199805-3999fd70-9795-41fc-96b5-121954fcc380.JPG)
 
 > `` Response ``
 ![default_response](https://user-images.githubusercontent.com/51251702/169199922-a2179e4e-33a3-4628-85f6-1b6b090bebd3.JPG)
+
+### 3. Create other intents ( custom intents ) ``` ex. '문의' ```
+> `` Training Phrases ``
+![custom_intent](https://user-images.githubusercontent.com/51251702/169200950-aca6455e-e332-4e3b-b266-f82656ab44d8.JPG)
+![custom_training](https://user-images.githubusercontent.com/51251702/169201217-22d5057f-b707-4926-abff-17217031d5fd.JPG)
+
+> `` Response ``
+![custom_response](https://user-images.githubusercontent.com/51251702/169201307-14271a3e-788e-4bf4-af47-adf2a92eb46a.JPG)
 
 ## Quickstart
 
