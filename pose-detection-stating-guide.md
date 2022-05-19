@@ -44,7 +44,7 @@ kaggle : https://www.kaggle.com/
  
 ![크기변환 데이터 학습](https://user-images.githubusercontent.com/75898031/163511060-4f73f6a1-e8e7-4cc9-8392-c0982c26e2eb.png)
 
-> Run machine running  
+> Run machine running     
 ![크기변환 머러를통한 데이터 학습](https://user-images.githubusercontent.com/75898031/163511090-df247f58-40ad-401b-a8a2-270dd1286d58.png)
 
 > Now pose detection is possible
