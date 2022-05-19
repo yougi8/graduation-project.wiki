@@ -16,7 +16,7 @@ Dialogflow can analyze different types of input provided by customers, including
 
 ### 3. Create other intents ( custom intents ) `` ex. '문의' ``   
 > `` Training Phrases ``   
-![custom_intent](https://user-images.githubusercontent.com/51251702/169200950-aca6455e-e332-4e3b-b266-f82656ab44d8.JPG)
+![image](https://user-images.githubusercontent.com/83686952/168990215-d62d2639-34cb-4ac8-afe6-7cadfb79a1f2.png)
 ![custom_training](https://user-images.githubusercontent.com/51251702/169201217-22d5057f-b707-4926-abff-17217031d5fd.JPG)
 
 > `` Response ``
