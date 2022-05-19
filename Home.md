@@ -1,4 +1,4 @@
-# Yoga Pose estimation
+# Yoga Pose Estimation
 
 ## Presentation Video
 > **Presentation 1 :**  https://youtu.be/4IcUK1IZtOo  
